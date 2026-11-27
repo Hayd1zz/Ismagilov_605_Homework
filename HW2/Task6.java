@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Hm6{
+public class Task6 {
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
         String str1 = scanner.nextLine();
